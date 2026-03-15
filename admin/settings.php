@@ -60,7 +60,7 @@ $spider_names = LeSpider_Detector::get_spider_setting_names();
 
 echo '<div class="wrap">';
 echo '<h1>蜘蛛统计设置</h1>';
-echo '<p>WordPress蜘蛛统计插件，设置蜘蛛访问统计。<a href="https://www.lezaiyun.com/1039.html" target="_blank">插件介绍</a>（关注公众号：<span style="color: red;">老蒋朋友圈</span>）</p>';
+echo '<p>WordPress蜘蛛统计插件，设置蜘蛛访问统计。<a href="https://www.laojiang.me/7213.html" target="_blank">插件介绍</a>（关注公众号：<span style="color: red;">老蒋朋友圈</span>）</p>';
 echo '<form method="post">';
 wp_nonce_field('lespider_settings_action');
 echo '<table class="form-table">

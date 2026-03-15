@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: LeSpider Analysis
- * Plugin URI: https://www.lezaiyun.com/1039.html
+ * Plugin URI: https://www.laojiang.me/7213.html
  * Description: 功能完整的WordPress搜索引擎蜘蛛访问统计插件，支持多搜索引擎统计和可视化数据展示。公众号：<span style="color: red;">老蒋朋友圈</span>
  * Version: 2.1.0
  * Author: 老蒋和他的小伙伴
- * Author URI: https://www.lezaiyun.com
+ * Author URI: https://www.laojiang.me
  * License: GPL2
  * Requires PHP: 7.4
  * Tested up to: 6.8
